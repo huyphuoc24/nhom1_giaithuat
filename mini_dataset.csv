@@ -1,0 +1,4 @@
+Node_ID,X_Coord,Y_Coord,Demand,Type
+0,0,0,0,Depot
+1,10.0,0.0,6,Customer
+2,13.75,14.5236875483,8,Customer

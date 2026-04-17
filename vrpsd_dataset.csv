@@ -1,0 +1,17 @@
+Node_ID,X_Coord,Y_Coord,Demand,Type
+0,50.0,50.0,0,Depot
+1,63.94,2.5,5,Customer
+2,24.49,13.95,2,Customer
+3,67.67,89.22,2,Customer
+4,59.05,3.18,2,Customer
+5,21.86,50.54,1,Customer
+6,56.12,71.6,9,Customer
+7,41.95,44.92,5,Customer
+8,80.94,0.65,3,Customer
+9,69.81,34.03,3,Customer
+10,21.53,76.35,2,Customer
+11,9.27,9.67,6,Customer
+12,60.37,80.71,8,Customer
+13,53.62,97.31,7,Customer
+14,7.88,29.32,10,Customer
+15,88.55,36.16,4,Customer
